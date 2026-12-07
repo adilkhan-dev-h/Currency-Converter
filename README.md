@@ -14,14 +14,6 @@ Currency Converter (Конвертер валют)
 - Сообщение об ошибке, если курс не удалось загрузить
 - Два дизайна: смартфон (по макету Figma) и ПК (одна широкая колонка, экраны от 860 px)
 
-Дизайн
-
-Вёрстка повторяет макет в Figma:
-[Currency Converter (Community)](https://www.figma.com/design/B98F8NPFejSUegKhgil6u0/Currency-Converter--Community-?node-id=0-1&p=f&t=EqXl8CqkvHUEJpKs-0)
-
-<img src="figma-qr.png" alt="QR-код со ссылкой на макет в Figma" width="160">
-
-Версия для ПК дополняет мобильный макет, потому что в Figma есть только дизайн для смартфона.
 
 Технологии
 
